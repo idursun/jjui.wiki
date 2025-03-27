@@ -1,7 +1,9 @@
 # Preview
 You can open the preview window by pressing `p`. 
 
-Preview window displays output of the `jj show` command of the selected revision. You can specify extra arguments you want to be passed to the `jj show` command in the `preview.extra_args` of the [configuration file](../Configuration).
+Preview window displays output of the `jj show` (or `jj op show`) command of the selected revision/file/operation. 
+
+You can specify extra arguments you want to be passed to the `jj show` command in the `preview.extra_args` of the [configuration file](../Configuration).
 
 For example, to show the summary along with the diff then you can use the following configuration:
 ```toml
