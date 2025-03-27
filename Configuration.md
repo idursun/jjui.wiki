@@ -24,10 +24,11 @@ Default configuration is
   describe = ["D"]
   edit = ["e"]
   diffedit = ["E"]
+  absorb = ["A"]
   split = ["s"]
   squash = ["S"]
   undo = ["u"]
-  evolog = ["O"]
+  evolog = ["v"]
   revset = ["L"]
   [keys.rebase]
     mode = ["r"]
@@ -63,6 +64,9 @@ Default configuration is
     mode = ["g"]
     push = ["p"]
     fetch = ["f"]
+  [keys.oplog]
+    mode = ["o"]
+    restore = ["r"]
 
 [ui]
   highlight_light = "#a0a0a0"
