@@ -51,7 +51,6 @@ Default configuration is
     scroll_down = ["ctrl+n"]
     half_page_down = ["ctrl+d"]
     half_page_up = ["ctrl+u"]
-    toggle_focus = ["tab"]
   [keys.bookmark]
     mode = ["b"]
     set = ["B"]
@@ -74,4 +73,7 @@ Default configuration is
 
 [preview]
   extra_args = []
+
+[oplog]
+  limit = 200
 ```
