@@ -5,8 +5,15 @@ You can edit the configuration by passing the `--config` argument.
 ```bash
 jjui --config
 ```
+### Key bindings
 
-Default configuration is
+Key binding support is limited by the key handling capabilities of the terminal emulator you are using.
+
+**Note**: Order of the modifiers matter; for example `ctrl+alt+up` is read as `alt+ctrl+up`, so `alt` should come before `ctrl`.
+
+**Note**: `shift` combined with letters is not supported by the underlying library that `jjui` is using for rendering and key handling. So, `ctrl+shift+f` is read as `ctrl+f`. However, `shift+f` can be defined as `F`, and it should work.
+
+### Default configuration
 
 ```toml
 [keys]
