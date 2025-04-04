@@ -13,6 +13,12 @@ Key binding support is limited by the key handling capabilities of the terminal 
 
 **Note**: `shift` combined with letters is not supported by the underlying library that `jjui` is using for rendering and key handling. So, `ctrl+shift+f` is read as `ctrl+f`. However, `shift+f` can be defined as `F`, and it should work.
 
+### Colours
+
+Highlight colour can be configured through `ui.highlight_dark` and `ui.highlight_light` configuration options. ANSI, ANSI256 and True Color values are supported. Dark or Light is chosen based on the theme you are using. 
+
+For example; Screen recordings are using Dracula theme with `ui.highlight_dark = '0'` configuration.
+
 ### Default configuration
 
 ```toml
