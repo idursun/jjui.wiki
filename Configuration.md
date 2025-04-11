@@ -1,5 +1,9 @@
 JJUI loads configuration on start up from the system's config directory. 
 
+* MacOS: `~/Library/Application Support/jjui/config.toml`
+* Linux: `~/.config/jjui/config.toml`
+* Windows: I yet to check this one.
+
 You can edit the configuration by passing the `--config` argument.
 
 ```bash
