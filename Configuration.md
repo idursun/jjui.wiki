@@ -4,7 +4,7 @@ JJUI loads configuration on start up from the system's config directory.
 * Linux: `~/.config/jjui/config.toml`
 * Windows: I yet to check this one.
 
-You can edit the configuration by passing the `--config` argument.
+You can edit the configuration in your `$EDITOR` by passing the `--config` argument:
 
 ```bash
 jjui --config
