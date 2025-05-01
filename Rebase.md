@@ -38,4 +38,20 @@ Can be set by pressing `b`. Source revision(s) will be placed before the target 
 <img width="992" alt="image" src="https://github.com/user-attachments/assets/4930112f-ba2f-472a-a884-13889103e18f" />
 
 when applied:
+
 <img width="992" alt="image" src="https://github.com/user-attachments/assets/5210e35b-0797-4432-b1bb-0594142ba104" />
+
+### insert
+The revision that's selected by pressing `i` is set to be the `--insert-after` argument and the one that you have selected by pressing `enter` is going to be the `--insert-before` argument. Effectively running the following command:
+
+```shell
+jj rebase -r <the revision when r was pressed> --insert-after <the revision when i was pressed> --insert-before <revision when enter was pressed>
+```
+
+before:
+
+<img width="826" alt="image" src="https://github.com/user-attachments/assets/b0237af4-e0c4-4ebc-9176-21de04ee57f6" />
+
+after:
+
+<img width="826" alt="image" src="https://github.com/user-attachments/assets/3e3ea9c2-8291-48ae-8912-01be18408156" />
