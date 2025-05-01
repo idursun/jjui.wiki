@@ -50,6 +50,7 @@ For example; Screen recordings are using Dracula theme with `ui.highlight_dark =
   revset = ["L"]
   quick_search = ["/"]
   quick_search_cycle = ["'"]
+  custom_commands = ["x"]
   [keys.rebase]
     mode = ["r"]
     revision = ["r"]
@@ -58,6 +59,7 @@ For example; Screen recordings are using Dracula theme with `ui.highlight_dark =
     after = ["a"]
     before = ["b"]
     onto = ["d"]
+    insert = ["i"]
   [keys.details]
     mode = ["l"]
     close = ["h"]
@@ -72,6 +74,8 @@ For example; Screen recordings are using Dracula theme with `ui.highlight_dark =
     scroll_down = ["ctrl+n"]
     half_page_down = ["ctrl+d"]
     half_page_up = ["ctrl+u"]
+    expand = ["ctrl+h"]
+    shrink = ["ctrl+l"]
   [keys.bookmark]
     mode = ["b"]
     set = ["B"]
@@ -91,11 +95,16 @@ For example; Screen recordings are using Dracula theme with `ui.highlight_dark =
 [ui]
   highlight_light = "#a0a0a0"
   highlight_dark = "#282a36"
+  auto_refresh_interval = 0
 
 [preview]
   extra_args = []
   show_at_start = false
+  width_percentage = 50.0
+  width_increment_percentage = 5.0
 
 [oplog]
   limit = 200
+
+[custom_commands]
 ```
