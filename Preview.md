@@ -16,3 +16,23 @@ If the currently selected item is a file, then `jj diff` output is displayed.
 While the preview window is showing, you can press; `ctrl+n` to scroll one line down, `ctrl+p` to scroll one line up, `ctrl+n` to scroll half page down, `ctrl+u` to scroll half page up. 
 
 ![GIF](https://github.com/idursun/jjui/wiki/gifs/jjui_preview.gif)
+
+### Configuration
+
+By default preview window has the following configuration:
+
+```toml
+[keys.preview]
+  mode = ["p"]
+  scroll_up = ["ctrl+p"]
+  scroll_down = ["ctrl+n"]
+  half_page_down = ["ctrl+d"]
+  half_page_up = ["ctrl+u"]
+  expand = ["ctrl+h"]
+  shrink = ["ctrl+l"]
+[preview]
+  extra_args = []
+  show_at_start = false
+  width_percentage = 50.0
+  width_increment_percentage = 5.0
+```
