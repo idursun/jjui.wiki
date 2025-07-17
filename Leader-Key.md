@@ -28,10 +28,6 @@ send = ["?"]
 More interesting are nested keymaps:
 
 ```toml
-[leader.e]
-help = "Edit current file"
-send = [ "$", "jj edit $change_id && vim $file", "enter" ]
-
 [leader.m]
 help = "Main bookmark"
 
@@ -56,3 +52,15 @@ Our `\mp` example does the following:
 - `b/move main`: `b` opens bookmarks menu. `/` start search. `move main` search for "move main".
 - `down`, `enter`: select the first result and execute (sets the bookmark).
 - `g`, `p`, `enter`: `g` opens Git menu, `p` selects push operations. executes the default `jj git push`. 
+
+
+## Contribute Leader keys that might be useful to others.
+
+```toml
+
+# Edit a particular file on a given change. From details view: `\e`.
+[leader.e]
+help = "Edit current file"
+send = [ "$", "jj edit $change_id && vim $file", "enter" ]
+
+```
