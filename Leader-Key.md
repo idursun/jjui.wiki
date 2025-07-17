@@ -28,6 +28,10 @@ send = ["?"]
 More interesting are nested keymaps:
 
 ```toml
+[leader.e]
+help = "Edit current file"
+send = [ "$", "jj edit $change_id && vim $file", "enter" ]
+
 [leader.m]
 help = "Main bookmark"
 
