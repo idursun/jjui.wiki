@@ -17,7 +17,7 @@ Leader keymaps are configured via the `leader` table.
 > And it can have the following optional attributes:
 >
 >
-> `context`: An array of context placeholders required to enable this entry.
+> `context`: An array of [context placeholders](https://github.com/idursun/jjui/blob/main/internal/jj/commands.go#L9-L14) required to enable this entry.
 >
 > `help`: Human message to show for keybinding.
 >
