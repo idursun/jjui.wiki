@@ -96,6 +96,6 @@ NOTE: uses [gum](https://github.com/charmbracelet/gum) to prompt for the revset 
 [leader.R]
 context = [ "$revset" ]
 help = "Save revset"
-send = [ "$", "jj config set --repo revset-aliases.$(gum input --paceholder 'Revset Alias') $revset", "enter" ]
+send = [ "$", "jj config set --repo revset-aliases.$(gum input --placeholder 'Revset Alias') $revset", "enter" ]
 ```
 
