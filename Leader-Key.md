@@ -88,12 +88,12 @@ help = "Edit file"
 send = [ "$", "jj edit $change_id && $EDITOR $file", "enter" ]
 ```
 
-#### Save the current revset under a new alias. (idea from [169](https://github.com/idursun/jjui/issues/169))
+#### Save the current revset under a new alias. (idea from [#169](https://github.com/idursun/jjui/issues/169))
 
 NOTE: uses [gum](https://github.com/charmbracelet/gum) to prompt for the revset alias.
 
 ```toml
-[leader.Rn]
+[leader.R]
 context = [ "$revset" ]
 help = "Save revset"
 send = [ "$", "jj config set --repo revset-aliases.$(gum input --paceholder 'Revset Alias') $revset", "enter" ]
