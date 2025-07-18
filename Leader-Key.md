@@ -54,7 +54,7 @@ help = "Before"
 command = [ ":", "new -B $change_id", "enter" ]
 ```
 
-In this example, `leader.m` does not have a `send` sequence, it is only used to set a `help` message for the `m` keymap. 
+In this example, `\n` does not have a `send` sequence, it is only used to set a `help` message for the `n` keymap. 
 But it does have a `context` requirement, meaning that the `n` key and its nested keymaps are only visible when `$change_id`
 context value is available. That is, when a revision is selected.
 
