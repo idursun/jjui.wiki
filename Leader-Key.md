@@ -78,13 +78,18 @@ others, this is the place :).
 
 #### Edit a file from revision detail. (idea from [#184](https://github.com/idursun/jjui/issues/184))
 
-The following key `\e` is enabled only when the cursor is over a file in details view.
+The following key `\E` is enabled only when the cursor is over a file in details view.
 It will open `$file` after making `$change_id` current.
 
 ```toml
 [leader.e]
 context = [ "$file", "$change_id" ]
-help = "Edit file"
+help = "Edit file in @"
+send = [ "$", "$EDITOR $file", "enter" ]
+
+[leader.E]
+context = [ "$file", "$change_id" ]
+help = "Edit file in change"
 send = [ "$", "jj edit $change_id && $EDITOR $file", "enter" ]
 ```
 
