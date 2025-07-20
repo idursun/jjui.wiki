@@ -104,3 +104,10 @@ help = "Save revset"
 send = [ "$", "jj config set --repo revset-aliases.$(gum input --placeholder 'Revset Alias') $revset", "enter" ]
 ```
 
+#### Create a bookmark on current change  (idea from [#67](https://github.com/idursun/jjui/issues/67))
+
+```toml
+[leader.bn]
+help = "Set new bookmark"
+send = [ "$", "jj bookmark set -r $change_id $(gum input --placeholder \"Name of the new bookmark\")", "enter" ]
+```
