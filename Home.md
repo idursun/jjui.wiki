@@ -19,5 +19,6 @@
 
 ### Customization
 * [Configuration](./Configuration): How to configure JJUI to your needs
+* [Command Line Options](./Command-Line-Options): Customize behavior with command line flags
 * [Leader Key](./Leader-Key): Create powerful mnemonic shortcuts with nested keymaps
 * [Themes](./Themes): Customize the appearance of the UI with detailed styling options
