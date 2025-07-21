@@ -9,7 +9,14 @@ Custom commands can be defined in the `custom_commands` section of the configura
 "tug" = { key = ["ctrl+t"], args = ["bookmark", "move", "--from", "closest_bookmark($change_id)", "--to", "closest_pushable($change_id)"] }
 ```
 
-Custom commands can have placeholder arguments like `$change_id`, `$operation_id` and `$file`. 
+Custom commands can have placeholder arguments like `$change_id`, `$operation_id`, `$file`, and `$revset`. 
+
+Custom commands can also change the revset. For example, the following custom command will filter the view to only show descendants of the selected revision:
+
+```toml
+[custom_commands]
+"show after revisions" = { key = ["M"], revset = "::$change_id" }
+```
 
 There is also a `show` argument which you can set it to be: 
 * `none` (default); command will run as is and will only be displayed in the status bar.

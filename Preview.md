@@ -3,15 +3,23 @@ You can open the preview window by pressing `p`.
 
 Preview window displays output of the `jj show` (or `jj op show`) command of the selected revision/file/operation. 
 
-You can specify extra arguments you want to be passed to the `jj show` command in the `preview.extra_args` of the [configuration file](../Configuration).
+You can specify commands to display the content of different item types in the preview window using the configuration options under the `preview` table in your [configuration file](../Configuration).
 
-For example, to show the summary along with the diff then you can use the following configuration:
+For example, to show the summary along with the diff for revisions, and to view the tree at the selected op log entry, you can use the following configuration:
 ```toml
 [preview]
-extra_args = ["--summary", "--git"]
+revision_command = ["show", "--color", "always", "--summary", "--git", "-r", "$change_id"]
+oplog_command = ["log", "--at-operation", "$operation_id", "--color", "always"]
+file_command = ["diff", "--color", "always", "-r", "$change_id", "$file"]
 ```
 
-If the currently selected item is a file, then `jj diff` output is displayed.
+The default commands are:
+```toml
+[preview]
+revision_command = ["show", "--color", "always", "-r", "$change_id"]
+oplog_command = ["op", "show", "$operation_id", "--color", "always"]
+file_command = ["diff", "--color", "always", "-r", "$change_id", "$file"]
+```
 
 While the preview window is showing, you can press; `ctrl+n` to scroll one line down, `ctrl+p` to scroll one line up, `ctrl+n` to scroll half page down, `ctrl+u` to scroll half page up. 
 
@@ -31,8 +39,10 @@ By default preview window has the following configuration:
   expand = ["ctrl+h"]
   shrink = ["ctrl+l"]
 [preview]
-  extra_args = []
   show_at_start = false
   width_percentage = 50.0
   width_increment_percentage = 5.0
+  revision_command = ["show", "--color", "always", "-r", "$change_id"]
+  oplog_command = ["op", "show", "$operation_id", "--color", "always"]
+  file_command = ["diff", "--color", "always", "-r", "$change_id", "$file"]
 ```

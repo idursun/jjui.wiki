@@ -10,6 +10,8 @@ In this mode, you can:
  - Restore selected files using `r`
  - View diff of the highlighted file by pressing `d`
  - Change revset to `files(name of the selected file)` using `*`, effectively showing all revisions that touched that file.
+ - Use `J` to jump to the parent revision
+ - Use `K` to jump to the child revision
 
 You can toggle file selection using `m` or `space` keys.
 
@@ -32,6 +34,5 @@ Pressing `r` restores the selected files to its previous state. (i.e. discard ch
 
 ## Show revisions that touched the file
 Pressing `*` will change the revset to `files(highligted file name)`; effectively showing all revisions that touched that file.
-
 
 <img width="912" alt="image" src="https://github.com/user-attachments/assets/ab33ae31-a9cb-4721-bf1c-ff72f1319bb7" />
