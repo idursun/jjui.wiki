@@ -165,7 +165,7 @@ The small inline dialog for confirmations (e.g., "Abandon all?").
 
 ### Example "Fire" theme
 
-<img width="1144" height="888" alt="image" src="https://github.com/user-attachments/assets/36be82ac-d489-4c85-9485-05af6983f5c8" />
+<img alt="fire theme screenshot" src="https://github.com/user-attachments/assets/36be82ac-d489-4c85-9485-05af6983f5c8" />
 
 ```toml
 "text" = { fg = "#F0E6D2", bg = "#1C1C1C" }
