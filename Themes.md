@@ -1,24 +1,26 @@
+Themes allow for detailed control over the application's appearance.
 
-Themes are defined in TOML files and allow for detailed control over the application's appearance.
-
-UI colors are defined in the `ui` section of the configuration file.
-
-```toml
-[ui.colors]
-"selected" = { bg = "red" }
-```
-
-Alternatively, you can load `ui.colors` values from a theme file by specifying its name in the `ui.theme` configuration.
+The following configuration loads a base theme from `~/.config/jjui/themes/my-theme.toml`.
 
 ```toml
+# ~/.config/jjui/config.toml
 [ui]
 theme = "my-theme"
 ```
 
-The theme file will be loaded from the `~/.config/jjui/themes/` directory.
+```toml
+# ~/.config/jjui/themes/my-theme.toml
+"selected" = { bg = "red", bold = true }
+```
+
+You can still override certain parts of theme by defining the overrides inside `ui.colors` section. For example the following configuration will load the theme from `my-theme` file but will set the `selected` style's background colour to red.
 
 ```toml
-"selected" = { bg = "red", bold = true }
+[ui]
+theme = "my-theme"
+
+[ui.colors]
+"selected" = { bg = "red" }
 ```
 
 > [!NOTE]
@@ -162,6 +164,8 @@ The small inline dialog for confirmations (e.g., "Abandon all?").
 *   Options use `selected` (for the highlighted choice) and `dimmed` (for other choices) styles.
 
 ### Example "Fire" theme
+
+<img width="1144" height="888" alt="image" src="https://github.com/user-attachments/assets/36be82ac-d489-4c85-9485-05af6983f5c8" />
 
 ```toml
 "text" = { fg = "#F0E6D2", bg = "#1C1C1C" }
