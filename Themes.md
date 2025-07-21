@@ -8,16 +8,20 @@ UI colors are defined in the `ui` section of the configuration file.
 "selected" = { bg = "red" }
 ```
 
-Alternatively, you can load the `ui.colors` values from a file by specifying the `ui.theme` value.
+Alternatively, you can load `ui.colors` values from a theme file by specifying its name in the `ui.theme` configuration.
 
 ```toml
 [ui]
 theme = "my-theme"
 ```
 
-In such case, theme file will be loaded from the `~/.config/jjui/themes/my-theme.toml` file.
+The theme file will be loaded from the `~/.config/jjui/themes/` directory.
 
-> [!IMPORTANT]
+```toml
+"selected" = { bg = "red", bold = true }
+```
+
+> [!NOTE]
 > Theme support is actively being developed. The information on this page is subject to change as the application evolves.
 
 ## Style Format
