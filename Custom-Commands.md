@@ -30,7 +30,7 @@ Custom command window is context aware so it won't display the commands that hav
 <img width="1185" height="914" alt="image" src="https://github.com/user-attachments/assets/e635fda0-80e2-47a9-9bc4-9541eecf4db5" />
 
 
-### Loading jj aliases as custom_commands.
+### Loading jj aliases as custom_commands. (idea from [#211](https://github.com/idursun/jjui/issues/211))
 
 You can use the following to import all your aliases as custom commands.
 
