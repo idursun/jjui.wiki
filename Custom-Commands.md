@@ -28,3 +28,15 @@ Custom commands menu can be opened by pressing `x` key. Each custom command can 
 Custom command window is context aware so it won't display the commands that have place holder but not applicable to the selected item.
 
 <img width="1185" height="914" alt="image" src="https://github.com/user-attachments/assets/e635fda0-80e2-47a9-9bc4-9541eecf4db5" />
+
+
+### Loading jj aliases as custom_commands.
+
+You can use the following to import all your aliases as custom commands.
+
+```bash
+echo "[custom_commands]" >> $JJUI_CONFIG_DIR/config.toml
+jj config list aliases -T '"\"" ++ name ++ "\" = { args = [ \"" ++ name ++ "\" ] }\n"' --no-pager |\
+    sed -e 's/aliases.//g' |\
+    tee -a $JJUI_CONFIG_DIR/config.toml
+```
