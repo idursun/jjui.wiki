@@ -18,3 +18,18 @@ Both command types support context-aware placeholders that are replaced with val
 * `$revset`: The current revset query
 
 These placeholders make it easy to create powerful commands that operate on your current selection.
+
+## History files
+
+History for exec `:`, `$` commands is stored in the [`$XDG_CACHE_HOME`](https://pkg.go.dev/os#UserCacheDir)`/jjui/history/` directory.
+
+
+A separate history file is used for `jj` and `shell` commands `exec_jj` and `exec_sh` respectively.
+For simplicity, each line of history files represent an item.
+
+If needed you can use the following to import your shell history and make it available on jjui's shell prompt:
+
+```bash
+mkdir -p ~/.cache/jjui/history
+history >> ~/.cache/jjui/history/exec_sh
+```
