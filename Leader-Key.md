@@ -47,11 +47,11 @@ help = "New change"
 
 [leader.na]
 help = "After"
-command = [ ":", "new -A $change_id", "enter" ]
+send = [ ":", "new -A $change_id", "enter" ]
 
 [leader.nb]
 help = "Before"
-command = [ ":", "new -B $change_id", "enter" ]
+send = [ ":", "new -B $change_id", "enter" ]
 ```
 
 In this example, `\n` does not have a `send` sequence, it is only used to set a `help` message for the `n` keymap. 
