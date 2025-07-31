@@ -9,6 +9,7 @@
   - [Command Execution](Command-Execution.md)
   - [Custom Commands](Custom-Commands.md)
   - [Fuzzy File Finder](Fuzzy-File-Finder.md)
+  - [Ace Jump](Ace-Jump.md)
 
 - [Revision Operations]()
   - [Rebase](Rebase.md)
