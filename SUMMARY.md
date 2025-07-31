@@ -23,3 +23,5 @@
   - [Leader Key](Leader-Key.md)
   - [Themes](Themes.md)
 
+- [How do I ...?](How-do-I.md)
+
