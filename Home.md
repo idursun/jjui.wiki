@@ -11,6 +11,7 @@
 * [Command Execution](./Command-Execution): Execute shell and jj commands directly from `jjui`
 * [Custom Commands](./Custom-Commands): Define your own commands with custom keybindings
 * [Fuzzy File Finder](./Fuzzy-File-Finder): Fuzzy find on all files and explore changes on them.
+* [Ace Jump](./Ace-Jump): Quickly move between revisions using fast key strokes.
 
 ### Revision Operations
 * [Rebase](./Rebase): Interactive rebase of commits
