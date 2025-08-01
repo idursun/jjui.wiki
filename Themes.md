@@ -12,6 +12,11 @@ theme = "my-theme"
 # ~/.config/jjui/themes/my-theme.toml
 "selected" = { bg = "red", bold = true }
 ```
+## Available themes.
+
+- [@vic](https://x.com/oeiuwq) maintains a collection of [462 jjui color themes generated from base16 and base64 color schemes](https://github.com/vic/tinted-jjui).
+
+## Overriding theme colors
 
 You can still override certain parts of theme by defining the overrides inside `ui.colors` section. For example the following configuration will load the theme from `my-theme` file but will set the `selected` style's background colour to red.
 
