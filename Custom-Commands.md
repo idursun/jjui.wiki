@@ -27,8 +27,7 @@ Custom commands menu can be opened by pressing `x` key. Each custom command can 
 
 Custom command window is context aware so it won't display the commands that have place holder but not applicable to the selected item.
 
-<img alt="image" src="https://github.com/user-attachments/assets/e635fda0-80e2-47a9-9bc4-9541eecf4db5" />
-
+<img width="1047" height="808" alt="image" src="https://github.com/user-attachments/assets/9039003f-6a74-446d-95c9-ab23dca1ebdf" />
 
 ### Loading jj aliases as custom_commands. (idea from [#211](https://github.com/idursun/jjui/issues/211))
 
