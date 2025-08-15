@@ -29,6 +29,26 @@ Custom command window is context aware so it won't display the commands that hav
 
 <img width="1047" height="808" alt="image" src="https://github.com/user-attachments/assets/9039003f-6a74-446d-95c9-ab23dca1ebdf" />
 
+### Example custom commands from the community
+
+#### Move commit up and down
+
+```toml
+[custom_commands."move commit down"]
+key = ["J"]
+args = ["rebase", "-r", "$change_id", "--insert-before", "$change_id-"]
+
+[custom_commands."move commit up"]
+key = ["K"]
+args = ["rebase", "-r", "$change_id", "--insert-after", "$change_id+"]
+```
+
+#### Toggle selected revision as parent to the working copy
+
+```toml
+"toggle parent" = { key = ["ctrl+p"], args = ["rebase", "-r", "@", "-d", "all:(parents(@) | $change_id) ~ (parents(@) & $change_id)"] }
+```
+
 ### Loading jj aliases as custom_commands. (idea from [#211](https://github.com/idursun/jjui/issues/211))
 
 You can use the following to import all your aliases as custom commands.
