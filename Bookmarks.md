@@ -2,6 +2,9 @@
 
 The bookmark menu in `jjui` provides a powerful interface for managing bookmarks directly from the Revisions view.
 
+<img width="1132" height="787" alt="image" src="https://github.com/user-attachments/assets/34f7a265-dfd5-4b8d-94cb-3f4074e72ab6" />
+
+
 ## How to Use
 
 - Press `b` to open the bookmark pop-up menu.
