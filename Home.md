@@ -5,6 +5,7 @@
 ## Features
 
 ### Core Features
+* [Revisions](./Revisions): Main view for exploring and managing revisions
 * [Preview](./Preview): View diffs and details of commits and files
 * [Details](./Details): Explore files in a commit, with diff, split, and restore capabilities
 * [Oplog](./Oplog): View the operation log of your repository
@@ -12,15 +13,24 @@
 * [Custom Commands](./Custom-Commands): Define your own commands with custom keybindings
 * [Fuzzy File Finder](./Fuzzy-File-Finder): Fuzzy find on all files and explore changes on them.
 * [Ace Jump](./Ace-Jump): Quickly move between revisions using fast key strokes.
+* [Exec](./Exec): Run interactive jj and shell commands
+* [Flash Messages](./Flash-Messages): See command output and errors in the UI
+* [Bookmarks](./Bookmarks): Manage bookmarks with a pop-up menu
+* [Git](./Git): Run git commands from a pop-up menu
 
 ### Revision Operations
 * [Rebase](./Rebase): Interactive rebase of commits
 * [Absorb](./Absorb): Automatically absorb changes into commits
 * [Abandon](./Abandon): Remove commits from your history
 * [Duplicate](./Duplicate): Copy revisions with interactive UI
+* [Squash](./Squash): Squash multiple revisions into one
+* [Evolog](./Evolog): Explore and restore changes from the evolution log
+* [Inline Describe](./Inline-Describe): Edit revision descriptions inline
+* [Bookmark](./Bookmark): Set or move bookmarks on revisions
 
 ### Customization
 * [Configuration](./Configuration): How to configure JJUI to your needs
 * [Command Line Options](./Command-Line-Options): Customize behavior with command line flags
 * [Leader Key](./Leader-Key): Create powerful mnemonic shortcuts with nested keymaps
 * [Themes](./Themes): Customize the appearance of the UI with detailed styling options
+* [Tracing](./Tracing): Highlight lanes and dim out-of-lane revisions
