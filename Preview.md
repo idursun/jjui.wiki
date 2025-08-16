@@ -38,3 +38,12 @@ By default preview window has the following configuration:
   oplog_command = ["op", "show", "$operation_id", "--color", "always"]
   file_command = ["diff", "--color", "always", "-r", "$change_id", "$file"]
 ```
+
+## Preview Window Position
+
+Pressing `P` will move the preview window to the bottom of the screen, and pressing it again will move it back to the side. You can configure `jjui` to show the preview window at the bottom by default by setting:
+
+```toml
+[preview]
+show_at_bottom = true
+```

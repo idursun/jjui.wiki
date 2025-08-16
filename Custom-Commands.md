@@ -11,6 +11,11 @@ Custom commands can be defined in the `custom_commands` section of the configura
 
 Custom commands can have placeholder arguments like `$change_id`, `$operation_id`, `$file`, and `$revset`. 
 
+You can also use the following placeholders for more advanced context-aware commands:
+- `$commit_id`: Refers to the currently selected commit ID.
+- `$checked_commit_ids`: Refers to all checked (selected) commit IDs.
+- `$checked_files`: Refers to all checked (selected) files.
+
 Custom commands can also change the revset. For example, the following custom command will filter the view to only show descendants of the selected revision:
 
 ```toml

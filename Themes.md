@@ -31,6 +31,25 @@ theme = "my-theme"
 > [!NOTE]
 > Theme support is actively being developed. The information on this page is subject to change as the application evolves.
 
+## Light and Dark Theme Syntax
+
+Theme configuration now allows you to choose different themes for light and dark modes. Use the following syntax in your configuration:
+
+```toml
+[ui.theme]
+light = "my-light-theme"
+dark = "my-dark-theme"
+```
+
+The previous syntax is still supported, which sets both light and dark themes to the same value:
+
+```toml
+[ui]
+theme = "my-theme"
+```
+
+This flexibility allows you to customize the appearance of `jjui` for different display environments.
+
 ## Style Format
 
 Themes are defined as a series of key-value pairs in a TOML file. Each entry consists of a **selector** (the key) that targets a UI element, and a **style table** (the value) that defines its appearance.

@@ -31,6 +31,29 @@ For example, to customize the appearance of selected items:
 
 For more detailed customization options, see the [Themes](./Themes) page.
 
+### Overriding Default Revset and Log Format
+
+By default, jjui reads and uses the default revset and log format as configured in jj. You can override these values in your configuration file:
+
+```toml
+[revisions]
+template = 'builtin_log_compact' # overrides jj's templates.log
+revset = ""  # overrides jj's revsets.log
+```
+
+This allows you to customize how revisions and logs are displayed in jjui, independent of your jj configuration.
+
+### Log Batching in Revisions
+
+Log batching is enabled by default in jjui. Instead of loading all revisions at startup, jjui loads the first 50 revisions and fetches more as you scroll. This improves startup times for large repositories, with minimal effect on small ones.
+
+This feature is turned on by default but you can turn it off with the following configuration:
+
+```toml
+[revisions]
+log_batching = false
+```
+
 ### Default configuration
 
 You can find the default configuration in the repo here: https://github.com/idursun/jjui/blob/main/internal/config/default/config.toml

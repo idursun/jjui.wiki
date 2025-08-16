@@ -46,9 +46,3 @@ jjui --period 5
 ## Configuration
 
 `jjui` uses a configuration file for additional settings. You can edit this file using `jjui --config`.
-
-For more information on other aspects of jjui:
-- [Configuration](Configuration.md)
-- [Custom Commands](Custom-Commands.md)
-- [Leader Key](Leader-Key.md)
-- [Themes](Themes.md)

@@ -36,3 +36,19 @@ Pressing `r` restores the selected files to its previous state. (i.e. discard ch
 Pressing `*` will change the revset to `files(highligted file name)`; effectively showing all revisions that touched that file.
 
 <img width="912" alt="image" src="https://github.com/user-attachments/assets/ab33ae31-a9cb-4721-bf1c-ff72f1319bb7" />
+
+## Conflict Markers
+
+The details view shows conflict markers next to files that have conflicts. This makes it easy to identify and resolve conflicted files directly from the details panel.
+
+## Overriding Default Revset and Log Format
+
+By default, jjui reads and uses the default revset and log format as configured in jj. You can override these values in your configuration file:
+
+```toml
+[revisions]
+template = 'builtin_log_compact' # overrides jj's templates.log
+revset = ""  # overrides jj's revsets.log
+```
+
+This allows you to customize how revisions and logs are displayed in jjui, independent of your jj configuration.
