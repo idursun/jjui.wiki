@@ -2,6 +2,9 @@
 
 The Git menu in `jjui` provides a convenient interface for running Git-related commands directly from the Revisions view.
 
+<img width="1132" height="787" alt="image" src="https://github.com/user-attachments/assets/016d047b-813d-4b33-bee0-f13610ddf05f" />
+
+
 ## How to Use
 
 - Press `g` to open the Git pop-up menu.
