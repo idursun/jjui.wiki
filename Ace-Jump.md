@@ -1,7 +1,8 @@
-Ace Jump is a feature in various coding environments, like Emacs and IntelliJ, that allows users to quickly navigate to specific locations in their code with minimal keystrokes. It enhances efficiency by enabling fast cursor movement across the editor.
 
-On jjui, you can enable Ace Jump mode by using `f` (mnemonic: find) also used as a motion in many vim-like environments.
+# Ace Jump
 
-Once enabled you will see change_ids and commit_ids get highlighted with a key you can press to go directly to that revision.
+Ace Jump is a navigation feature inspired by tools like Emacs and IntelliJ, designed to help you quickly move to specific revisions in your repository with minimal keystrokes. In jjui, you can activate Ace Jump mode by pressing `f` (mnemonic: find), which is also familiar to users of vim-like environments.
 
-Jump is performed as soon as the shortest non-ambiguous prefix has been entered. This typically involves 1-3 keystrokes in most cases.
+When Ace Jump mode is enabled, change IDs and commit IDs are highlighted with shortcut keys. You can press the corresponding key to instantly jump to the desired revision. The jump is performed as soon as you enter the shortest non-ambiguous prefix, usually requiring only 1-3 keystrokes.
+
+Ace Jump is especially useful when working with large repositories or when you need to quickly switch between different parts of your history.
