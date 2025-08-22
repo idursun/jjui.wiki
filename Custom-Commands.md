@@ -60,8 +60,8 @@ args = ["rebase", "-r", "$change_id", "--insert-after", "$change_id+"]
 key = ["N"]
 args = ["new", "--no-edit", "-A", "$change_id"]
 ```
-- Hit `<ret>` to immediately begin editing its description message!
-- Great for keeping chains of TODOs
+- Hit `<ret>` to immediately begin editing its description message inline! (`inline describe`)
+- This is great for keeping TODO notes as chains of empty commits
 
 ### Loading jj aliases as custom_commands. (idea from [#211](https://github.com/idursun/jjui/issues/211))
 
