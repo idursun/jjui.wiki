@@ -54,7 +54,7 @@ args = ["rebase", "-r", "$change_id", "--insert-after", "$change_id+"]
 "toggle parent" = { key = ["ctrl+p"], args = ["rebase", "-r", "@", "-d", "all:(parents(@) | $change_id) ~ (parents(@) & $change_id)"] }
 ```
 
-#### New `N`ote commit (insert an empty commit inline after `@`)
+#### New `N`ote commit (insert an empty commit inline after `@`. Idea from #278)
 ```toml
 [custom_commands."new note commit"]
 key = ["N"]
