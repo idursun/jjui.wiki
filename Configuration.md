@@ -56,4 +56,4 @@ log_batching = false
 
 ### Default configuration
 
-You can find the default configuration in the repo here: https://github.com/idursun/jjui/blob/main/internal/config/default/config.toml
+You can find the default configuration in the repo here: [https://github.com/idursun/jjui/blob/main/internal/config/default/config.toml](https://github.com/idursun/jjui/blob/main/internal/config/default/config.toml)
