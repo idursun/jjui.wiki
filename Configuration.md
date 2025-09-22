@@ -1,7 +1,6 @@
 JJUI loads configuration on start up from the system's config directory. 
 
-* MacOS: `~/Library/Application Support/jjui/config.toml`
-* Linux: `~/.config/jjui/config.toml`
+* Linux & macOS: `~/.config/jjui/config.toml`
 * Windows: `%AppData%/jjui/config.toml` (Might have to manually create folder).
 * Custom: `$JJUI_CONFIG_DIR/config.toml`
 
