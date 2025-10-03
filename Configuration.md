@@ -53,6 +53,18 @@ This feature is turned on by default but you can turn it off with the following 
 log_batching = false
 ```
 
+### Suggest Mode in Exec Commands
+
+When running custom exec jj or exec shell commands (not to be confused with custom commands), you can choose between several suggestion modes: *off*, *regex*, *fuzzy*.
+They match the input for your custom exec command with your previously run custom exec commands.
+You can configure the suggest mode with `suggest.exec.mode` configuration option:  
+
+```toml
+[suggest]
+  [suggest.exec]
+    mode = "fuzzy" # Accepted values: "off" (default), "regex", "fuzzy".
+```
+
 ### Default configuration
 
 You can find the default configuration in the repo here: [https://github.com/idursun/jjui/blob/main/internal/config/default/config.toml](https://github.com/idursun/jjui/blob/main/internal/config/default/config.toml)
