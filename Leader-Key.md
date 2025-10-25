@@ -1,11 +1,10 @@
 > Leader key is inspired by vim's Leader, and emacs' hydra/which-key/transient.
 
-Leader is a prefix key that allows navigating a tree of keymaps where leafs are actions to be performed in the UI as if the user typed them directly. 
+Leader is a prefix key that allows navigating a tree of keymaps where leafs are actions to be performed in the UI as if the user typed them directly.
 
 When Leader is activated (default keybinding is backslash: `\`), the user can navigate a keymap tree using single letter keystrokes. Actions are leafs on this tree and represent key sequences sent to the UI.
 
 Leader keymaps represent mnemonic shortcuts that can do anything that is possible via jjui key-bindings, and allow user defined workflows that fit each person's mental model.
-
 
 ## Leader configuration (on your [config.toml](https://github.com/idursun/jjui/wiki/Configuration))
 
@@ -24,7 +23,6 @@ Leader keymaps are configured via the `leader` table.
 > `send`: An array of keys to send into the UI.
 >
 > Each element of the `send` array is either a [tea.keyName](https://github.com/charmbracelet/bubbletea/blob/b224818d994537a25de86e2658fb9f437ea0baf4/key.go#L261) like `enter`, `ctrl+s`, `down`, etc. or a custom string sent directly into the UI.  
-
 
 ## Examples
 
@@ -47,14 +45,14 @@ help = "New change"
 
 [leader.na]
 help = "After"
-send = [ ":", "new -A $change_id", "enter" ]
+send = [ ":", "new -A \"$change_id\"", "enter" ]
 
 [leader.nb]
 help = "Before"
-send = [ ":", "new -B $change_id", "enter" ]
+send = [ ":", "new -B \"$change_id\"", "enter" ]
 ```
 
-In this example, `\n` does not have a `send` sequence, it is only used to set a `help` message for the `n` keymap. 
+In this example, `\n` does not have a `send` sequence, it is only used to set a `help` message for the `n` keymap.
 But it does have a `context` requirement, meaning that the `n` key and its nested keymaps are only visible when `$change_id`
 context value is available. That is, when a revision is selected.
 
@@ -63,10 +61,9 @@ send the configured keys into jjui's event loop as if typed by the user:
 
 - `:` Opens "exec jj" interactive command.
 - types `new -A $change_id`
-- executes the command by sending enter key. 
+- executes the command by sending enter key.
 
-
-## Contribute Leader keys that might be useful to others.
+## Contribute Leader keys that might be useful to others
 
 Leader keys are intended to be user defined, so they fit your workflow and help you
 easily do repetitive tasks.
@@ -90,7 +87,7 @@ send = [ "$", "$EDITOR $file", "enter" ]
 [leader.E]
 context = [ "$file", "$change_id" ]
 help = "Edit file in change"
-send = [ "$", "jj edit $change_id && $EDITOR $file", "enter" ]
+send = [ "$", "jj edit \"$change_id\" && $EDITOR $file", "enter" ]
 ```
 
 #### Save the current revset under a new alias. (idea from [#169](https://github.com/idursun/jjui/issues/169))
@@ -109,5 +106,5 @@ send = [ "$", "jj config set --repo revset-aliases.$(gum input --placeholder 'Re
 ```toml
 [leader.bn]
 help = "Set new bookmark"
-send = [ "$", "jj bookmark set -r $change_id $(gum input --placeholder \"Name of the new bookmark\")", "enter" ]
+send = [ "$", "jj bookmark set -r \"$change_id\" $(gum input --placeholder \"Name of the new bookmark\")", "enter" ]
 ```
