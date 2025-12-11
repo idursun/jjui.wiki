@@ -6,11 +6,11 @@
 
 ### Core Features
 * [Revisions](./Revisions): Main view for exploring and managing revisions
-* [Preview](./Preview): View diffs and details of commits and files
+* [Preview](./Preview): View diffs and details of commits and files (with mouse-aware scrolling and auto placement)
 * [Details](./Details): Explore files in a commit, with diff, split, and restore capabilities
 * [Oplog](./Oplog): View the operation log of your repository
 * [Command Execution](./Command-Execution): Execute shell and jj commands directly from `jjui`
-* [Custom Commands](./Custom-Commands): Define your own commands with custom keybindings
+* [Custom Commands](./Custom-Commands): Define your own commands with custom keybindings, key sequences, and Lua scripting
 * [Fuzzy File Finder](./Fuzzy-File-Finder): Fuzzy find on all files and explore changes on them.
 * [Ace Jump](./Ace-Jump): Quickly move between revisions using fast key strokes.
 * [Exec](./Exec): Run interactive jj and shell commands
