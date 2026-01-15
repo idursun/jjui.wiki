@@ -153,6 +153,10 @@ end
 '''
 ```
 
+![jjui-custom-cmd-quick-revset](https://github.com/user-attachments/assets/d6f65be6-3ec7-4a48-8c7c-f2c70511dffc)
+
+
+
 ### Open files with editor
 
 Open a file in editor in details view.
