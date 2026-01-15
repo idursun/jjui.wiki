@@ -153,7 +153,7 @@ end
 '''
 ```
 
-![jjui-custom-cmd-quick-revset](https://github.com/user-attachments/assets/d6f65be6-3ec7-4a48-8c7c-f2c70511dffc)
+![jjui_custom_command](https://github.com/user-attachments/assets/c589664c-f186-4811-ba4c-cdbc99b99249)
 
 
 
