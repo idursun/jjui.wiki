@@ -141,7 +141,6 @@ local selected = choose({
         "mine()",
         "all()",
         "trunk()..@",
-        "author('me')",
         revset.default()
     },
     title = "Quick Revset"
@@ -170,6 +169,21 @@ end
 -- or your editor
 os.execute("code " .. file)
 '''
+```
+### New revision with `--insert-after`
+
+Create new revision after a revision, like `jj new --insert-after -r $ChangeID`
+
+```toml
+[custom_commands.new_insert_after]
+key = ["N"]
+lua = '''
+  jj("new", "-A", context.change_id())
+  revisions.refresh()
+
+  local new_change_id = jj("log", "-r", "@", "-T", "change_id.shortest()", "--no-graph")
+  revisions.navigate{to=new_change_id}
+  '''
 ```
 
 ### Push with `--named`
