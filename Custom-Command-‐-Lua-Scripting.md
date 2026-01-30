@@ -96,6 +96,7 @@ Execute Jujutsu commands in different modes.
 | ------------------------------- | ---------------------------------------------------------------------------------------------------------------------- | ----------------------------- | ------------------------------------------------------------------ |
 | `copy_to_clipboard(text)`       | Copy text to system clipboard                                                                                          | `bool, error (string or nil)` | `local ok, err = copy_to_clipboard("text")`                        |
 | `split_lines(text, keep_empty)` | Split text into lines. By default, empty lines are removed. Args: `text` (string), `keep_empty` (bool, default: false) | `table` (array of strings)    | `local lines = split_lines(output)` or `split_lines(output, true)` |
+| `exec_shell(command)`           | Execute a shell command interactively. Unlike `os.execute`, this properly returns to jjui after the command exits.     | `bool`                        | `exec_shell("vim " .. file)`                                       |
 
 ## Examples
 
@@ -170,7 +171,9 @@ if not file then
     flash("No file selected")
     return
 end
--- or your editor
+-- exec_shell returns to jjui after the editor exits
+exec_shell("vim " .. file)
+-- or your external editor
 os.execute("code " .. file)
 '''
 ```
