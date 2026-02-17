@@ -107,7 +107,7 @@ Execute Jujutsu commands in different modes.
 key = ["Y"]
 lua = '''
 local checked_files = context.checked_files()
-if checked_files then
+if checked_files and #checked_files > 0 then
     local file_names = table.concat(checked_files, " ")
     copy_to_clipboard(file_names)
     flash("Copied checked files: " .. file_names)
