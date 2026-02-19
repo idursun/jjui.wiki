@@ -8,6 +8,42 @@ This guide covers what changed and how to update your configuration.
 
 ---
 
+## TL;DR
+
+**If you have `[custom_commands]` or `[keys]` in your config, run:**
+
+```sh
+jjui --config --migrate
+```
+
+This converts them automatically. Then you're done.
+
+**If you have `[leader]` sequences**, rewrite them as `seq` bindings:
+
+```toml
+[[bindings]]
+action = "ui.open_revset"
+seq = ["g", "r"]
+scope = "revisions"
+```
+
+**If you want to add new custom actions**, use `[[actions]]` + `[[bindings]]` in `config.toml`, or `config.lua` for scripting:
+
+```toml
+[[actions]]
+name = "my-action"
+lua = 'flash("hello")'
+
+[[bindings]]
+action = "my-action"
+key = "H"
+scope = "revisions"
+```
+
+Read on for the full reference.
+
+---
+
 ## What Was Removed
 
 | Old | Replacement |
